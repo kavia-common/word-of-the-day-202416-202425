@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/home/kavia/workspace/code-generation/word-of-the-day-202416-202425/word_of_the_day_frontend"
+}
